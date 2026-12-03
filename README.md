@@ -106,3 +106,5 @@ You have more optional parameters, see the examples for details
 
 
 # Enjoy these stable features and take it eZ in all things throughout life!
+
+**Official status:** Officially Supported for Exponential 6.
